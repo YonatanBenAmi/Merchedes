@@ -1,0 +1,88 @@
+*
+{
+    margin: 0px;
+    direction: rtl;
+}
+body
+{
+    direction: rtl;
+    background-color: #b1c3da;
+}
+.logo
+{
+    height: 80px;
+    transition:2s;
+}
+.logo:hover
+{
+    /* גורם ללוגו להסתובב 360 מעלות כאשר אני עובר מעחיו עם העכבר */
+    transform: rotate(360deg);
+    /* גורם שכל הפעולה תקרה ב2 שניות */
+    transition:2s;
+}
+.p-link
+{
+    padding-top: 60px;
+}
+.helek1
+{
+height: 1000px;
+border: 1px solid;
+}
+.helek2
+{
+ text-align: right;   
+}
+footer
+{
+    color: gray;
+    background-color: #212529;
+    text-align: center;
+}
+.logo-chor_kesher
+{
+    height: 50px;
+}
+.center
+{
+    text-align: center;
+}
+.godel
+{
+    width: 100%;
+    transition: 1.5s;
+}
+.gode2
+{
+    height: 20rem;
+}
+.sivuv
+{
+    transition: 2s; 
+    box-sizing: border-box; 
+}
+.sivuv:hover
+{
+    transform: rotate(360deg);
+}
+img:hover
+{
+transform: scale(0.95);
+transition: 0.8s;
+}
+.div-car
+{
+    color: gray;
+    background-color: #212529;
+    text-align: center;
+    height: 5rem;
+    line-height: 5rem;
+}
+.color-gray
+{
+    color: gray;
+}
+.img-a
+{
+    box-shadow: 10px 10px 10px 10px  #212529;
+}
